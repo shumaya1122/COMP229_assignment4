@@ -51,12 +51,7 @@ function Home() {
         <h2>My Mission</h2>
 
         <p>
-          My mission is to continuously develop my knowledge and skills in
-          software engineering and artificial intelligence while creating
-          practical and meaningful technology solutions. I aim to apply what I
-          learn through academic projects and hands-on development while
-          improving my programming, problem-solving, system design, and
-          documentation skills.
+          Testing CI/CD
         </p>
 
         <p>
